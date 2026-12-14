@@ -1,0 +1,6 @@
+{
+  "name": "AlphaQuant M15: MQL5 Expert Advisor Studio",
+  "description": "Quantitative statistical arbitrage and volatility-adjusted Expert Advisor for MetaTrader 5 on the 15-minute timeframe with Ornstein-Uhlenbeck Z-score, rolling linear regression, and strict risk guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
